@@ -77,3 +77,27 @@ function savetoDb(data){
       }
     });
 }
+
+// let request = savetoDb("My name");
+//  request.then(()=>{ console.log("Promise resolved");
+//     console.log(request);
+
+//  })
+//  .catch(()=>{ console.log("Promise rejected");
+//     console.log(request);
+//  });
+
+
+ // Promise chaining
+
+   savetoDb("My name")
+   .then(() => {
+    console.log(" data 1 saved, Promise resolved");
+    return savetoDb("My name 2");
+   })
+   .then(() => {
+    console.log(" data 2 saved, Promise resolved");
+   })
+    .catch(() => {
+    console.log("Promise rejected");
+   });
