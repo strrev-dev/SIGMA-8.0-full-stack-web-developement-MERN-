@@ -15,14 +15,53 @@
 
 // callback hell
 
- let h1 = document.querySelector('h1');
+//  let h1 = document.querySelector('h1');
   
- function changeColor(color, delay, callback){
-    setTimeout(()=>{
-        h1.style.color = color;
-        if(callback){
-            callback();
-        }
-    },delay);
- }
- changeColor('red', 1000, ()=>{changeColor('green', 1000, ()=>{changeColor('blue', 1000, ()=>{changeColor('yellow', 1000)})})});
+//  function changeColor(color, delay, callback){
+//     setTimeout(()=>{
+//         h1.style.color = color;
+//         if(callback){
+//             callback();
+//         }
+//     },delay);
+//  }
+//  changeColor('red', 1000, ()=>{changeColor('green', 1000, ()=>{changeColor('blue', 1000, ()=>{changeColor('yellow', 1000)})})});
+
+// function savetoDb(data, success, failure) {
+//   const internetSpeed = Math.floor(Math.random() * 10) + 1;
+
+//   if (internetSpeed > 4) {
+//     success();
+//   } else {
+//     failure();
+//   }
+// }
+
+// savetoDb(
+//   "apna college",
+//   () => {
+//     console.log("success1: data1 saved");
+//     savetoDb(
+//       "hello world",
+//       () => {
+//         console.log("success2: data2 saved");
+//         savetoDb(
+//           "deepan",
+//           () => {
+//             console.log("success3: data3 saved");
+//           },
+//           () => {
+//             console.log("failure3: weak connection");
+//           }
+//         );
+//       },
+//       () => {
+//         console.log("failure2: weak connection");
+//       }
+//     );
+//   },
+//   () => {
+//     console.log("failure1: weak connection");
+//   }
+// );
+
