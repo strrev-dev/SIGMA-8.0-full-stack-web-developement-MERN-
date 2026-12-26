@@ -65,3 +65,15 @@
 //   }
 // );
 
+function savetoDb(data){
+    return new Promise((resolve, reject) => 
+    {
+     const internetSpeed = Math.floor(Math.random()*10 +1);
+      if(internetSpeed > 4){
+        resolve(`success : ${data} was saved `);
+      }
+      else {
+        reject(`failure : ${data} was not saved due to weak connection`);
+      }
+    });
+}
